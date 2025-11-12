@@ -47,6 +47,8 @@ public class InternController {
     	up.setName(newIntern.getName());
     	up.setEmail(newIntern.getEmail());
     	up.setMobile(newIntern.getMobile());
+    	up.setIdCardType(newIntern.getIdCardType());
+    	up.setBatch(newIntern.getBatch());
 		return internRepo.save(up);
     	
     }
